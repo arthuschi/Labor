@@ -10,3 +10,5 @@ add_executable(Swap-ex src/swap_main.c)
 
 add_executable(print_hist-ex src/printHist_main.c)
 
+add_executable(USB_auslesen-ex src/USBauslesen_main.c)
+

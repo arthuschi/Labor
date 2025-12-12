@@ -72,7 +72,7 @@ int main(int argc, char *argv[]){
 
     int max_hist_s = max_arr_struct(&hist_s);
 
-    //Hausaufgabe
+    
     int max = hist[0];
     for(int i = 1; i < length; i++){
         if(hist[i] > max) 
@@ -97,6 +97,4 @@ int main(int argc, char *argv[]){
 
     return 1;
 
-
-    
 }
